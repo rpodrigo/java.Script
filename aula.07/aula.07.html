@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>manipulacao do Dom</title>
 </head>
+
 <body>
     <div id="conterner">
         <h1>Manipulacaodo Dom</h1>
-        <ul class="list">
+        <ul id="list">
             <li>item 1</li>
             <li>item 2</li>
             <li>item 3</li>
@@ -17,8 +19,10 @@
 
     </div>
 
-    <button id="addbtm">adicionar item</button>
-    <button id="removerBnt">remover item item</button>
-    
+    <button id="addBtn" onclick="adicionarItem()">adicionar item</button>
+    <button id="removerBtn" onclick="removerItem()">remover item item</button>
+
 </body>
+<script src="aula-07.js"></script>
+
 </html>
